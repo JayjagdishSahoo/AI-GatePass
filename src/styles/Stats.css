@@ -1,0 +1,30 @@
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    padding:80px;
+    background:#eef5ff;
+}
+
+.stat-card{
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-8px);
+}
+
+.stat-card h1{
+    font-size:45px;
+    color:#2563eb;
+}
+
+.stat-card p{
+    margin-top:10px;
+    font-size:18px;
+}
